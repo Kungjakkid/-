@@ -1,5 +1,5 @@
 const SUPABASE_URL = 'https://sohcfnompdphlkefwtzj.supabase.co';
-const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYXNlIiwicmVmIjoic29oY2Zub21wZHBobGtlZnd0emoiLCJyb2xlIjoiYW5vbiIsImlhdCI6MTc4NDUxMzY5NiwiZXhwIjoyMTAwMDg5Njk2fQ.yFi6jCC1o05j-RPB7V4hz93a3hI8aMGAytKdvMfXrjo';
+const SUPABASE_KEY = 'sb_publishable_KGrfevUzjkxeHvUsNLLr3Q_C9R9cA4v';
 const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {auth: { persistSession: false }});
 let selectedMode = 'normal';
 function toast(message){const el=document.getElementById('toast');el.textContent=message;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2200)}
