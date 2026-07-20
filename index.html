@@ -16,16 +16,23 @@
       <span id="connection" class="status offline">ยังไม่เชื่อมต่อ</span>
     </header>
 
-    <section id="remote">
-      <section class="card hero-card">
-        <div>
-          <span class="label">สถานะ Mac</span>
-          <h2 id="mac-status">กำลังตรวจสอบ…</h2>
-          <p id="mac-detail">รอข้อมูลจาก Order Manager</p>
-        </div>
-        <button id="refresh-button" class="icon-button" aria-label="อัปเดต">↻</button>
-      </section>
+    <section class="card hero-card">
+      <div>
+        <span class="label">สถานะ Mac</span>
+        <h2 id="mac-status">กำลังตรวจสอบ…</h2>
+        <p id="mac-detail">รอข้อมูลจาก Order Manager</p>
+      </div>
+      <button id="refresh-button" class="icon-button" aria-label="อัปเดต">↻</button>
+    </section>
 
+    <div id="tabs" class="tabs" role="tablist">
+      <button class="tab active" role="tab" aria-selected="true" aria-controls="panel-control" data-tab="control"><span class="tab-icon">▶</span>ทำออเดอร์</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="panel-jobs" data-tab="jobs"><span class="tab-icon">≡</span>งานล่าสุด</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="panel-files" data-tab="files"><span class="tab-icon">↓</span>ไฟล์ PDF</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="panel-orders" data-tab="orders"><span class="tab-icon">☰</span>ออเดอร์</button>
+    </div>
+
+    <section id="panel-control" class="panel active" role="tabpanel">
       <section class="card">
         <h2>ทำออเดอร์</h2>
         <p>เลือกว่าจะทำเฉพาะออเดอร์ใหม่ หรือรวบรวมทั้งหมด</p>
@@ -40,17 +47,23 @@
           <button class="action" data-action="tiktok"><b>T</b><span>TikTok</span></button>
         </div>
       </section>
+    </section>
 
+    <section id="panel-jobs" class="panel" role="tabpanel">
       <section class="card">
         <div class="section-head"><h2>งานล่าสุด</h2></div>
         <div id="jobs" class="jobs"><p class="muted">ยังไม่มีคำสั่ง</p></div>
       </section>
+    </section>
 
+    <section id="panel-files" class="panel" role="tabpanel">
       <section class="card">
         <div class="section-head"><h2>ดาวน์โหลด PDF</h2><small class="muted">ลบอัตโนมัติใน 24 ชม.</small></div>
         <div id="files"><p class="muted">ยังไม่มีไฟล์จาก Mac</p></div>
       </section>
+    </section>
 
+    <section id="panel-orders" class="panel" role="tabpanel">
       <section class="card">
         <div class="section-head"><h2>รายละเอียดออเดอร์</h2><span id="order-total" class="status online">0 ออเดอร์</span></div>
         <div id="orders"><p class="muted">ยังไม่มีรายละเอียดที่ซิงก์จาก Mac</p></div>
